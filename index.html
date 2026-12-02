@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danielle Janse van Vuuren</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* VOICE plain and personal: a working engineer's site, written in her own voice
+   IDEA a printed project index: ruled rows of work, like the contents page of a portfolio book
+   PICTURE the type itself: a large first-person statement, then the ruled list of live stores
+   COLOUR white and near-black, one cobalt for links and hover; night is the same, inverted
+   TYPE IBM Plex Sans throughout, weight and size doing the work
+   LAYOUT one wide column with a narrow label column on the left; on a phone the labels sit above */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101010);--ink:light-dark(#141414,#ececec);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#2c2c2c);--acc:light-dark(#1f3bff,#8fa0ff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.015em}
+.page{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding:28px 0 0;font-size:15.5px}
+header .name{font-weight:600}
+header nav{display:flex;gap:6px 22px;flex-wrap:wrap}
+header nav a{text-decoration:none;color:var(--mute);padding:4px 0}
+header nav a:hover{color:var(--ink)}
+.intro{padding:clamp(64px,11vw,140px) 0 clamp(56px,8vw,100px)}
+.intro p{font-size:clamp(27px,3.9vw,46px);line-height:1.2;letter-spacing:-.02em;max-width:22em;text-wrap:pretty}
+.intro p .m{color:var(--mute)}
+.intro .where{margin-top:28px;font-size:17px;letter-spacing:0;color:var(--mute)}
+section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:36px 0 56px;border-top:1px solid var(--ink)}
+section>h2{font-size:15.5px;font-weight:600;letter-spacing:0;padding-top:4px}
+.rows{display:grid}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 9.5em;gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none}
+.rows .row:first-child{padding-top:2px}
+.row h3{font-size:clamp(22px,2.4vw,28px);line-height:1.15}
+.row .what{color:var(--ink)}
+.row .what span{display:block;color:var(--mute);font-size:15.5px;margin-top:4px}
+.row .go{text-align:right;white-space:nowrap;font-size:15.5px;color:var(--mute)}
+a.row:hover h3,a.row:hover .go{color:var(--acc)}
+a.row:hover{color:inherit}
+.prose{display:grid;gap:18px;max-width:40em}
+.prose .big{font-size:clamp(21px,2.3vw,26px);line-height:1.35;letter-spacing:-.01em}
+.chain{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;font-weight:500;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chain i{font-style:normal;color:var(--mute)}
+.note{color:var(--mute);font-size:15.5px}
+.jobs .row{grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 5em}
+.jobs .row h3{font-size:20px}
+.jobs .when{text-align:right;white-space:nowrap;color:var(--mute);font-size:15.5px}
+.kv{display:grid;grid-template-columns:180px minmax(0,1fr);gap:10px 24px}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+footer{border-top:1px solid var(--ink);padding:40px 0 56px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px}
+footer h2{font-size:15.5px;font-weight:600;padding-top:6px}
+footer .mail{font-size:clamp(26px,4vw,46px);letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
+footer .links{margin-top:18px;display:flex;gap:8px 24px;flex-wrap:wrap;color:var(--mute)}
+footer .small{margin-top:48px;font-size:14px;color:var(--mute)}
+@media(max-width:820px){section,footer{grid-template-columns:minmax(0,1fr);gap:16px}.row,.jobs .row{grid-template-columns:minmax(0,1fr) auto}.row .what{grid-column:1/-1;grid-row:2}.kv{grid-template-columns:minmax(0,1fr);gap:2px}.kv dd{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <a class="name" href="#" style="text-decoration:none">Danielle Janse van Vuuren</a>
+  <nav><a href="#work">Work</a><a href="#automation">Automation</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="intro">
+  <p>I'm a software engineer who builds Shopify stores and React websites, <span class="m">and the WhatsApp bots and n8n workflows that run behind them.</span></p>
+  <p class="where">Cape Town, South Africa. Currently at Counet and S'MORE, and finishing my Honours at Belgium Campus.</p>
+</div>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="rows" id="stores"></div>
+</section>
+
+<section id="automation">
+  <h2>Automation</h2>
+  <div class="prose">
+    <p class="big">At Counet I build WhatsApp bots with Meta Business Suite and WhatsApp Flows, and connect them to n8n workflows, so customer conversations turn straight into work the business can act on.</p>
+    <div class="chain">Customer on WhatsApp <i>→</i> WhatsApp Flow <i>→</i> n8n workflow <i>→</i> the business's tools</div>
+    <p>Before that, at Spring Media, I built internal automations with n8n and LLM APIs to cut down repetitive tasks. I also build React sites that run on the company's VPS and Google Cloud Run.</p>
+    <p class="note">This is private client work, so I describe how it works rather than name the projects.</p>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="prose">
+    <p class="big">Predictive Modelling of Water Usage in Data Centre Cooling Systems Using Machine Learning</p>
+    <p>My Honours thesis at Belgium Campus iTversity, completing in 2026. Data centres use large amounts of water to keep servers cool, and I'm using machine learning in Python to model and predict that usage.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="rows jobs" id="jobs"></div>
+</section>
+
+<section>
+  <h2>Skills and education</h2>
+  <dl class="kv">
+    <dt>Web and e-commerce</dt><dd>React, Shopify, WordPress, Elementor, JavaScript, HTML/CSS</dd>
+    <dt>AI and automation</dt><dd>n8n, LLM APIs, WhatsApp Flows, Meta Business Suite, Python, machine learning</dd>
+    <dt>Data</dt><dd>PostgreSQL, SQL Server, MongoDB, Airtable</dd>
+    <dt>Tools and hosting</dt><dd>Git and GitHub, Google Cloud Run, VPS</dd>
+    <dt>Education</dt><dd>Bachelor of Computing Honours, Belgium Campus iTversity, completing 2026<br>Bachelor of Computing, Software Engineering, Belgium Campus iTversity, 2023–2025. 76.4% weighted average, 29 distinctions.</dd>
+  </dl>
+</section>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <div>
+    <a class="mail" href="mailto:daniellejansevv@gmail.com">daniellejansevv@gmail.com</a>
+    <div class="links"><a href="https://www.linkedin.com/in/danielle-janse-van-vuuren/">LinkedIn ↗</a><span>Cape Town, Western Cape</span><span>Open to remote work</span></div>
+    <p class="small">© 2026 Danielle Janse van Vuuren</p>
+  </div>
+</footer>
+
+</div>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const stores=[
+ ["S'MORE","https://trysmore.com/","trysmore.com","Women's hormone and cycle support supplements.","Built the Shopify store and now run it as COO"],
+ ["ThickPlot","https://www.thickplot.co.za/","thickplot.co.za","High-protein Greek yogurt from Cape Town, sold as one-off orders or weekly subscriptions.","Built the Shopify store, freelance"],
+ ["Nora Ross","https://noraross.com/","noraross.com","Family-owned haircare and wellness brand, founded in 1983.","Shopify store, with Spring Media"],
+ ["Vain Saint","https://www.vainsaint.com/","vainsaint.com","Luxury chrome press-on nails in steel, gold and silver.","Shopify store, with Spring Media"],
+ ["Dear Biology","https://dearbiology.com/","dearbiology.com","Melatonin-free sleep support supplement.","Shopify store, with Spring Media"]
+];
+document.getElementById('stores').innerHTML=stores.map(s=>`<a class="row" href="${s[1]}" target="_blank" rel="noopener"><h3>${esc(s[0])}</h3><p class="what">${esc(s[3])}<span>${esc(s[4])}</span></p><span class="go">${esc(s[2])} ↗</span></a>`).join('');
+const jobs=[
+ ["Chief Operating Officer, S'MORE","Built and manage the Shopify store; run day-to-day operations and tech support.","2026 –"],
+ ["Software Engineer, Counet","React websites, WhatsApp bots with Meta Business Suite and WhatsApp Flows, n8n workflows.","2026 –"],
+ ["Freelance web developer","Shopify stores for clients including S'MORE, ThickPlot and Cubs.","2026 –"],
+ ["AI Developer, Spring Media","Joined as an intern and moved to full-time. AI automation with n8n and LLM APIs; Shopify stores for Vain Saint, Nora Ross and Dear Biology; WordPress sites with Elementor.","2025–26"]
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="row"><h3>${esc(j[0])}</h3><p class="what">${esc(j[1])}</p><span class="when">${esc(j[2])}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
